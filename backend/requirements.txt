@@ -1,0 +1,24 @@
+# Django and Core Dependencies
+Django==5.2.6
+djangorestframework==3.15.2
+django-cors-headers==4.6.0
+python-dotenv==1.0.1
+
+# Production Server
+gunicorn==23.0.0
+
+# Database - PostgreSQL for Cloud SQL
+psycopg2-binary==2.9.10
+
+# For Azure SQL Server (if needed)
+mssql-django==1.5
+
+# Static Files and Cloud Storage
+google-cloud-storage==2.19.0
+django-storages[google]==1.14.4
+
+# Monitoring and Logging
+google-cloud-logging==3.11.3
+
+# Security
+django-environ==0.11.2
